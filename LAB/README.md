@@ -1,11 +1,8 @@
 # LAB
 
-Store laboratory records and practical work in this folder.
+Store laboratory experiment programs, source code, output screenshots, and lab records here.
 
-Suggested organization:
-
-- `Experiment-01/`
-- `Experiment-02/`
-- `Experiment-03/`
-
-For each experiment, add the aim, requirements, procedure, source code (if applicable), sample input/output, and result.
+Suggested structure:
+- Experiment-01/
+- Experiment-02/
+- Experiment-03/
